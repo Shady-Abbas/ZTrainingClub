@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- ═══════════════════════════════════════════════════════════════
+         HOMEPAGE  — inherits website.homepage, replaces #wrap content
+    ════════════════════════════════════════════════════════════════ -->
+    <record id="homepage_ztraining_content" model="ir.ui.view">
+        <field name="name">Z Training Club - Homepage Content</field>
+        <field name="type">qweb</field>
+        <field name="key">website.homepage_ztraining_content</field>
+        <field name="inherit_id" ref="website.homepage"/>
+        <field name="website_id" ref="website.default_website"/>
+        <field name="active">True</field>
+        <field name="arch" type="xml">
+            <xpath expr="//div[@id='wrap']" position="replace">
+<div id="wrap" class="o_editable">
+
+    <!-- ── HERO ── -->
+    <section style="background: linear-gradient(135deg, #1a3c6e 0%, #2196f3 100%); min-height: 80vh; display:flex; align-items:center;">
+        <div class="container text-white text-center py-5">
+            <h1 class="display-3 fw-bold mb-4">Z Training Club</h1>
+            <h2 class="display-6 mb-4">نادي التدريب الزي</h2>
+            <p class="lead fs-4 mb-5">منصة تدريب إلكترونية تساعدك على تطوير مهاراتك والانطلاق في سوق العمل</p>
+            <div class="d-flex gap-3 justify-content-center flex-wrap">
+                <a href="/slides" class="btn btn-light btn-lg px-5 py-3 fw-bold" style="color:#1a3c6e;">ابدأ رحلتك المهنية الآن</a>
+                <a href="/about" class="btn btn-outline-light btn-lg px-5 py-3">تعرف علينا</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── STATS ── -->
+    <section class="py-5" style="background:#f8f9fa;">
+        <div class="container">
+            <div class="row text-center g-4">
+                <div class="col-6 col-md-3">
+                    <h2 class="fw-bold display-5" style="color:#1a3c6e;">18+</h2>
+                    <p class="text-muted">مجموعة واتساب متخصصة</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h2 class="fw-bold display-5" style="color:#2196f3;">33K+</h2>
+                    <p class="text-muted">متابع على منصات التواصل</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h2 class="fw-bold display-5" style="color:#1a3c6e;">86K+</h2>
+                    <p class="text-muted">وصول رقمي</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h2 class="fw-bold display-5" style="color:#2196f3;">8-12%</h2>
+                    <p class="text-muted">معدل تفاعل</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── SERVICES ── -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-2" style="color:#1a3c6e;">خدماتنا</h2>
+            <p class="text-center text-muted mb-5">حلول متكاملة للتطوير المهني والمؤسسي</p>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm text-center p-4 rounded-3">
+                        <div style="font-size:2.5rem; margin-bottom:1rem;">🏢</div>
+                        <h5 class="fw-bold" style="color:#1a3c6e;">Corporate Solutions</h5>
+                        <p class="text-muted small">حلول تدريبية مخصصة للشركات والمؤسسات</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm text-center p-4 rounded-3">
+                        <div style="font-size:2.5rem; margin-bottom:1rem;">📚</div>
+                        <h5 class="fw-bold" style="color:#1a3c6e;">Training &amp; Development</h5>
+                        <p class="text-muted small">برامج تدريبية شاملة لتطوير المهارات</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm text-center p-4 rounded-3">
+                        <div style="font-size:2.5rem; margin-bottom:1rem;">💼</div>
+                        <h5 class="fw-bold" style="color:#1a3c6e;">Employment &amp; Recruitment</h5>
+                        <p class="text-muted small">ربط المواهب بفرص العمل المناسبة</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm text-center p-4 rounded-3">
+                        <div style="font-size:2.5rem; margin-bottom:1rem;">🛤️</div>
+                        <h5 class="fw-bold" style="color:#1a3c6e;">Career Pathways</h5>
+                        <p class="text-muted small">مسارات مهنية واضحة لمستقبلك</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm text-center p-4 rounded-3">
+                        <div style="font-size:2.5rem; margin-bottom:1rem;">⭐</div>
+                        <h5 class="fw-bold" style="color:#1a3c6e;">Professional Services</h5>
+                        <p class="text-muted small">خدمات مهنية متخصصة وشاملة</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm text-center p-4 rounded-3">
+                        <div style="font-size:2.5rem; margin-bottom:1rem;">🤝</div>
+                        <h5 class="fw-bold" style="color:#1a3c6e;">Professional Communities</h5>
+                        <p class="text-muted small">مجتمعات مهنية متخصصة ونشطة</p>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5">
+                <a href="/services" class="btn btn-lg text-white px-5" style="background:#1a3c6e;">اكتشف جميع خدماتنا</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── COMMUNITIES ── -->
+    <section class="py-5" style="background:#f0f7ff;">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-2" style="color:#1a3c6e;">مجتمعاتنا المهنية</h2>
+            <p class="text-center text-muted mb-5">انضم إلى مجتمع المحترفين في مجالك</p>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow text-center p-4">
+                        <div style="font-size:3rem;">🎧</div>
+                        <h5 class="fw-bold mt-2" style="color:#1a3c6e;">نادي خدمة العملاء</h5>
+                        <p class="text-muted small">مجتمع متخصص لمحترفي خدمة العملاء</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow text-center p-4">
+                        <div style="font-size:3rem;">🏗️</div>
+                        <h5 class="fw-bold mt-2" style="color:#1a3c6e;">مجتمع المهندسين المدنيين</h5>
+                        <p class="text-muted small">شبكة مهنية للمهندسين المدنيين</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow text-center p-4">
+                        <div style="font-size:3rem;">🩺</div>
+                        <h5 class="fw-bold mt-2" style="color:#1a3c6e;">مجتمع الأطباء</h5>
+                        <p class="text-muted small">مجتمع طبي متخصص للأطباء والمختصين</p>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <a href="/communities" class="btn btn-lg text-white px-5" style="background:#1a3c6e;">استعرض المجتمعات</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── CTA ── -->
+    <section class="py-5 text-white text-center" style="background: linear-gradient(135deg, #1a3c6e 0%, #2196f3 100%);">
+        <div class="container py-4">
+            <h2 class="display-5 fw-bold mb-3">ابدأ رحلتك التدريبية اليوم</h2>
+            <p class="lead mb-4">انضم إلى آلاف المحترفين الذين طوروا مساراتهم المهنية مع Z Training Club</p>
+            <div class="d-flex gap-3 justify-content-center flex-wrap">
+                <a href="/slides" class="btn btn-light btn-lg px-5" style="color:#1a3c6e; font-weight:bold;">سجّل الآن</a>
+                <a href="/contactus" class="btn btn-outline-light btn-lg px-5">تواصل معنا</a>
+            </div>
+            <div class="mt-4">
+                <span class="me-3">📱 +971542217714</span>
+                <span>✉️ info@ztrainingclub.com</span>
+            </div>
+        </div>
+    </section>
+
+</div>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- ═══════════════════════════════════════════════════════════════
+         FOOTER  — website-specific override of website.layout footer
+    ════════════════════════════════════════════════════════════════ -->
+    <record id="footer_ztraining" model="ir.ui.view">
+        <field name="name">Z Training Club Footer</field>
+        <field name="type">qweb</field>
+        <field name="key">website.footer_custom</field>
+        <field name="inherit_id" ref="website.layout"/>
+        <field name="website_id" ref="website.default_website"/>
+        <field name="active">True</field>
+        <field name="arch" type="xml">
+            <xpath expr="//div[@id='footer']" position="replace">
+<div id="footer" t-ignore="true" t-if="not no_footer"
+     style="background:#1a3c6e; color:#fff;">
+    <div class="container py-5">
+        <div class="row g-4">
+            <div class="col-md-4">
+                <h5 class="fw-bold mb-3 text-white">Z Training Club</h5>
+                <p style="color:rgba(255,255,255,0.7);">
+                    منصة تدريب إلكترونية تساعدك على تطوير مهاراتك
+                    والانطلاق في سوق العمل في الإمارات والخليج.
+                </p>
+            </div>
+            <div class="col-md-4">
+                <h5 class="fw-bold mb-3 text-white">روابط سريعة</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-1"><a href="/" style="color:rgba(255,255,255,0.7); text-decoration:none;">الصفحة الرئيسية</a></li>
+                    <li class="mb-1"><a href="/about" style="color:rgba(255,255,255,0.7); text-decoration:none;">من نحن</a></li>
+                    <li class="mb-1"><a href="/slides" style="color:rgba(255,255,255,0.7); text-decoration:none;">الدورات</a></li>
+                    <li class="mb-1"><a href="/services" style="color:rgba(255,255,255,0.7); text-decoration:none;">خدماتنا</a></li>
+                    <li class="mb-1"><a href="/communities" style="color:rgba(255,255,255,0.7); text-decoration:none;">مجتمعات مهنية</a></li>
+                    <li class="mb-1"><a href="/events" style="color:rgba(255,255,255,0.7); text-decoration:none;">الورش والفعاليات</a></li>
+                    <li class="mb-1"><a href="/contactus" style="color:rgba(255,255,255,0.7); text-decoration:none;">تواصل معنا</a></li>
+                </ul>
+            </div>
+            <div class="col-md-4">
+                <h5 class="fw-bold mb-3 text-white">تواصل معنا</h5>
+                <p style="color:rgba(255,255,255,0.7);">📞 +971542217714</p>
+                <p style="color:rgba(255,255,255,0.7);">✉️ info@ztrainingclub.com</p>
+                <p style="color:rgba(255,255,255,0.7);">🌍 UAE | Gulf | Middle East</p>
+            </div>
+        </div>
+        <hr style="border-color:rgba(255,255,255,0.2); margin-top:2rem; margin-bottom:1rem;"/>
+        <div class="text-center" style="color:rgba(255,255,255,0.6); font-size:0.875rem;">
+            <p class="mb-0">&#169; 2024 Z Training Club | نادي التدريب الزي. جميع الحقوق محفوظة.</p>
+        </div>
+    </div>
+</div>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- ═══════════════════════════════════════════════════════════════
+         ABOUT US PAGE
+    ════════════════════════════════════════════════════════════════ -->
+    <record id="page_about_ztraining_view" model="ir.ui.view">
+        <field name="name">About Us - Z Training Club</field>
+        <field name="type">qweb</field>
+        <field name="key">website.page_about_ztraining</field>
+        <field name="arch" type="xml">
+            <t t-name="website.page_about_ztraining">
+<t t-call="website.layout">
+    <div id="wrap" class="o_editable">
+
+        <!-- Hero -->
+        <section class="py-5 text-white text-center" style="background:#1a3c6e;">
+            <div class="container py-4">
+                <h1 class="display-4 fw-bold">من نحن</h1>
+                <p class="lead mt-3">Z Training Club - نادي التدريب الزي</p>
+            </div>
+        </section>
+
+        <!-- About Content -->
+        <section class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="fw-bold mb-4" style="color:#1a3c6e;">من نحن؟</h2>
+                    <p class="lead">نادي Z Training هو منصة تدريب إلكترونية متكاملة تهدف إلى تطوير مهارات الأفراد ومساعدتهم على الانطلاق في سوق العمل.</p>
+                    <p>نقدم برامج تدريبية متخصصة تشمل التدريب المهني، التوظيف، المسارات الوظيفية، والمجتمعات المهنية المتخصصة في الإمارات ودول الخليج والشرق الأوسط.</p>
+                    <p>نخدم الباحثين عن عمل، الموظفين، الخريجين، والمهنيين الراغبين في تطوير مساراتهم المهنية.</p>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <div class="row g-4 mt-2">
+                        <div class="col-6">
+                            <div class="p-4 rounded" style="background:#f0f7ff; border:2px solid #1a3c6e;">
+                                <h3 class="fw-bold" style="color:#1a3c6e; font-size:2.5rem;">18+</h3>
+                                <p class="mb-0">مجموعة واتساب متخصصة</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="p-4 rounded" style="background:#f0f7ff; border:2px solid #1a3c6e;">
+                                <h3 class="fw-bold" style="color:#1a3c6e; font-size:2.5rem;">33K+</h3>
+                                <p class="mb-0">متابع على منصات التواصل</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="p-4 rounded" style="background:#f0f7ff; border:2px solid #1a3c6e;">
+                                <h3 class="fw-bold" style="color:#1a3c6e; font-size:2.5rem;">86K+</h3>
+                                <p class="mb-0">وصول رقمي</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="p-4 rounded" style="background:#f0f7ff; border:2px solid #1a3c6e;">
+                                <h3 class="fw-bold" style="color:#1a3c6e; font-size:2.5rem;">8-12%</h3>
+                                <p class="mb-0">معدل تفاعل</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vision & Mission -->
+        <section class="py-5" style="background:#f8f9fa;">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="p-4 h-100 rounded" style="background:#1a3c6e; color:#fff;">
+                            <h3 class="fw-bold mb-3">🎯 رؤيتنا</h3>
+                            <p>أن نكون المنصة التدريبية الرائدة في منطقة الخليج العربي، التي تُمكِّن الأفراد من تحقيق إمكاناتهم الكاملة وتحقيق النجاح المهني.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="p-4 h-100 rounded" style="background:#2196f3; color:#fff;">
+                            <h3 class="fw-bold mb-3">🚀 رسالتنا</h3>
+                            <p>تقديم تجربة تدريبية متميزة ومتكاملة تجمع بين التعليم الإلكتروني والمجتمعات المهنية وفرص التوظيف لدعم الباحثين عن العمل والمهنيين.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+</t>
+            </t>
+        </field>
+    </record>
+
+    <!-- ═══════════════════════════════════════════════════════════════
+         SERVICES PAGE
+    ════════════════════════════════════════════════════════════════ -->
+    <record id="page_services_ztraining_view" model="ir.ui.view">
+        <field name="name">Services - Z Training Club</field>
+        <field name="type">qweb</field>
+        <field name="key">website.page_services_ztraining</field>
+        <field name="arch" type="xml">
+            <t t-name="website.page_services_ztraining">
+<t t-call="website.layout">
+    <div id="wrap" class="o_editable">
+
+        <section class="py-5 text-white text-center" style="background:#1a3c6e;">
+            <div class="container py-4">
+                <h1 class="display-4 fw-bold">خدماتنا</h1>
+                <p class="lead">حلول متكاملة للتطوير المهني والمؤسسي</p>
+            </div>
+        </section>
+
+        <section class="container py-5">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm text-center p-4">
+                        <div class="mb-3" style="font-size:3rem;">🏢</div>
+                        <h4 class="fw-bold" style="color:#1a3c6e;">Corporate Solutions</h4>
+                        <p>حلول تدريبية مخصصة للشركات والمؤسسات. نصمم برامج تدريبية متكاملة تتناسب مع احتياجات فريقك وأهداف مؤسستك.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm text-center p-4">
+                        <div class="mb-3" style="font-size:3rem;">📚</div>
+                        <h4 class="fw-bold" style="color:#1a3c6e;">Training &amp; Development</h4>
+                        <p>برامج تدريبية شاملة للأفراد والمجموعات في مختلف المجالات المهنية والتقنية والإدارية.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm text-center p-4">
+                        <div class="mb-3" style="font-size:3rem;">💼</div>
+                        <h4 class="fw-bold" style="color:#1a3c6e;">Employment &amp; Recruitment</h4>
+                        <p>خدمات التوظيف والاستقطاب. نربط المواهب المؤهلة بفرص العمل المناسبة في الإمارات ودول الخليج.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm text-center p-4">
+                        <div class="mb-3" style="font-size:3rem;">🛤️</div>
+                        <h4 class="fw-bold" style="color:#1a3c6e;">Career Pathways</h4>
+                        <p>مسارات مهنية واضحة ومدروسة تساعدك على التخطيط لمستقبلك المهني وتحقيق أهدافك الوظيفية.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm text-center p-4">
+                        <div class="mb-3" style="font-size:3rem;">⭐</div>
+                        <h4 class="fw-bold" style="color:#1a3c6e;">Professional Services</h4>
+                        <p>خدمات مهنية متخصصة تشمل استشارات مهنية، تطوير السيرة الذاتية، التحضير للمقابلات، وبناء العلامة الشخصية.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm text-center p-4">
+                        <div class="mb-3" style="font-size:3rem;">🤝</div>
+                        <h4 class="fw-bold" style="color:#1a3c6e;">Professional Communities</h4>
+                        <p>مجتمعات مهنية متخصصة تجمع المحترفين في مختلف القطاعات عبر +18 مجموعة واتساب نشطة.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 text-center" style="background:#f0f7ff;">
+            <div class="container">
+                <h2 class="fw-bold mb-4" style="color:#1a3c6e;">هل تحتاج إلى حلول مخصصة؟</h2>
+                <p class="lead mb-4">تواصل معنا وسنصمم لك برنامجاً يناسب احتياجاتك تماماً</p>
+                <a href="/contactus" class="btn btn-lg text-white px-5" style="background:#1a3c6e;">تواصل معنا الآن</a>
+            </div>
+        </section>
+
+    </div>
+</t>
+            </t>
+        </field>
+    </record>
+
+    <!-- ═══════════════════════════════════════════════════════════════
+         PROFESSIONAL COMMUNITIES PAGE
+    ════════════════════════════════════════════════════════════════ -->
+    <record id="page_communities_ztraining_view" model="ir.ui.view">
+        <field name="name">Professional Communities - Z Training Club</field>
+        <field name="type">qweb</field>
+        <field name="key">website.page_communities_ztraining</field>
+        <field name="arch" type="xml">
+            <t t-name="website.page_communities_ztraining">
+<t t-call="website.layout">
+    <div id="wrap" class="o_editable">
+
+        <section class="py-5 text-white text-center" style="background:#1a3c6e;">
+            <div class="container py-4">
+                <h1 class="display-4 fw-bold">مجتمعاتنا المهنية</h1>
+                <p class="lead">انضم إلى مجتمع المحترفين في مجالك</p>
+            </div>
+        </section>
+
+        <section class="container py-5">
+            <div class="text-center mb-5">
+                <p class="lead">نمتلك شبكة من المجتمعات المهنية المتخصصة عبر واتساب ومنصات التواصل الاجتماعي</p>
+                <div class="row justify-content-center g-3 mt-2">
+                    <div class="col-auto"><span class="badge fs-6 px-3 py-2" style="background:#1a3c6e;">18+ مجموعة متخصصة</span></div>
+                    <div class="col-auto"><span class="badge fs-6 px-3 py-2" style="background:#2196f3;">33,000+ متابع</span></div>
+                    <div class="col-auto"><span class="badge fs-6 px-3 py-2" style="background:#1a3c6e;">86,000+ وصول رقمي</span></div>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow text-center p-4">
+                        <div style="font-size:4rem;">🎧</div>
+                        <h4 class="fw-bold mt-3" style="color:#1a3c6e;">نادي خدمة العملاء</h4>
+                        <p>مجتمع متخصص لمحترفي خدمة العملاء. نشارك أفضل الممارسات، التحديات المهنية، وفرص التطوير في قطاع خدمة العملاء.</p>
+                        <a href="/contactus" class="btn mt-auto text-white" style="background:#1a3c6e;">انضم الآن</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow text-center p-4">
+                        <div style="font-size:4rem;">🏗️</div>
+                        <h4 class="fw-bold mt-3" style="color:#1a3c6e;">مجتمع المهندسين المدنيين</h4>
+                        <p>شبكة مهنية للمهندسين المدنيين في الإمارات والخليج. تبادل الخبرات، الفرص الوظيفية، والتطورات التقنية في المجال.</p>
+                        <a href="/contactus" class="btn mt-auto text-white" style="background:#1a3c6e;">انضم الآن</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow text-center p-4">
+                        <div style="font-size:4rem;">🩺</div>
+                        <h4 class="fw-bold mt-3" style="color:#1a3c6e;">مجتمع الأطباء</h4>
+                        <p>مجتمع طبي متخصص يجمع الأطباء والمختصين الصحيين. نقاشات علمية، تطوير مهني، وشبكة طبية محترفة.</p>
+                        <a href="/contactus" class="btn mt-auto text-white" style="background:#1a3c6e;">انضم الآن</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 text-center" style="background:#1a3c6e; color:#fff;">
+            <div class="container">
+                <h2 class="fw-bold mb-3">هل أنت متخصص في مجال آخر؟</h2>
+                <p class="lead mb-4">تواصل معنا لإنشاء مجتمع مهني في تخصصك</p>
+                <a href="/contactus" class="btn btn-light btn-lg px-5" style="color:#1a3c6e;">تواصل معنا</a>
+            </div>
+        </section>
+
+    </div>
+</t>
+            </t>
+        </field>
+    </record>
+
+</odoo>

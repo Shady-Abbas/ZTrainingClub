@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- ─── Navigation Menu ───────────────────────────────────────── -->
+    <!-- Home -->
+    <record id="menu_home" model="website.menu">
+        <field name="name">الصفحة الرئيسية</field>
+        <field name="url">/</field>
+        <field name="website_id" ref="website.default_website"/>
+        <field name="parent_id" ref="website.main_menu"/>
+        <field name="sequence">10</field>
+    </record>
+
+    <!-- About Us -->
+    <record id="menu_about" model="website.menu">
+        <field name="name">من نحن</field>
+        <field name="url">/about</field>
+        <field name="website_id" ref="website.default_website"/>
+        <field name="parent_id" ref="website.main_menu"/>
+        <field name="sequence">20</field>
+    </record>
+
+    <!-- Courses -->
+    <record id="menu_courses" model="website.menu">
+        <field name="name">الدورات</field>
+        <field name="url">/slides</field>
+        <field name="website_id" ref="website.default_website"/>
+        <field name="parent_id" ref="website.main_menu"/>
+        <field name="sequence">30</field>
+    </record>
+
+    <!-- Services -->
+    <record id="menu_services" model="website.menu">
+        <field name="name">خدماتنا</field>
+        <field name="url">/services</field>
+        <field name="website_id" ref="website.default_website"/>
+        <field name="parent_id" ref="website.main_menu"/>
+        <field name="sequence">40</field>
+    </record>
+
+    <!-- Professional Communities -->
+    <record id="menu_communities" model="website.menu">
+        <field name="name">مجتمعات مهنية</field>
+        <field name="url">/communities</field>
+        <field name="website_id" ref="website.default_website"/>
+        <field name="parent_id" ref="website.main_menu"/>
+        <field name="sequence">50</field>
+    </record>
+
+    <!-- Workshops & Events -->
+    <record id="menu_events" model="website.menu">
+        <field name="name">الورش والفعاليات</field>
+        <field name="url">/events</field>
+        <field name="website_id" ref="website.default_website"/>
+        <field name="parent_id" ref="website.main_menu"/>
+        <field name="sequence">60</field>
+    </record>
+
+    <!-- Contact Us -->
+    <record id="menu_contact" model="website.menu">
+        <field name="name">تواصل معنا</field>
+        <field name="url">/contactus</field>
+        <field name="website_id" ref="website.default_website"/>
+        <field name="parent_id" ref="website.main_menu"/>
+        <field name="sequence">70</field>
+    </record>
+
+    <!-- Register -->
+    <record id="menu_register" model="website.menu">
+        <field name="name">سجل الآن</field>
+        <field name="url">/web/login</field>
+        <field name="website_id" ref="website.default_website"/>
+        <field name="parent_id" ref="website.main_menu"/>
+        <field name="sequence">80</field>
+    </record>
+</odoo>

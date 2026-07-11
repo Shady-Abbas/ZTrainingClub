@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- ─── Company Information ─────────────────────────────────── -->
+    <record id="base.main_company" model="res.company">
+        <field name="name">Z Training Club</field>
+        <field name="email">info@ztrainingclub.com</field>
+        <field name="phone">+971542217714</field>
+        <field name="website">https://ztraining.web14msserver.com</field>
+    </record>
+</odoo>

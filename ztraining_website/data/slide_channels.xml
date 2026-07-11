@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- ─── eLearning Courses ─────────────────────────────────────── -->
+
+    <record id="course_customer_service" model="slide.channel">
+        <field name="name">Customer Service: Client Interaction Fundamentals</field>
+        <field name="description">أساسيات التعامل مع العملاء. تعلم مهارات التواصل الفعّال والتعامل مع شكاوى العملاء وبناء علاقات مهنية ناجحة.</field>
+        <field name="channel_type">training</field>
+        <field name="visibility">public</field>
+        <field name="enroll">public</field>
+        <field name="website_published">True</field>
+        <field name="website_id" ref="website.default_website"/>
+    </record>
+
+    <record id="course_hr_training" model="slide.channel">
+        <field name="name">Human Resources &amp; Training Management</field>
+        <field name="description">دورة شاملة في إدارة الموارد البشرية والتدريب والتطوير المؤسسي. أسس التوظيف وتقييم الأداء وبناء بيئة عمل متميزة.</field>
+        <field name="channel_type">training</field>
+        <field name="visibility">public</field>
+        <field name="enroll">public</field>
+        <field name="website_published">True</field>
+        <field name="website_id" ref="website.default_website"/>
+    </record>
+
+    <record id="course_corporate_solutions" model="slide.channel">
+        <field name="name">Corporate Solutions &amp; Business Development</field>
+        <field name="description">حلول تدريبية متكاملة للشركات والمؤسسات. برامج تطوير مخصصة لرفع كفاءة الموظفين وتحقيق أهداف المنظمة.</field>
+        <field name="channel_type">training</field>
+        <field name="visibility">public</field>
+        <field name="enroll">public</field>
+        <field name="website_published">True</field>
+        <field name="website_id" ref="website.default_website"/>
+    </record>
+
+    <record id="course_career_pathways" model="slide.channel">
+        <field name="name">Career Pathways Program</field>
+        <field name="description">برنامج مسارات مهنية متكامل يساعدك على تحديد وتطوير مسارك المهني في سوق العمل. من التخطيط إلى التنفيذ.</field>
+        <field name="channel_type">training</field>
+        <field name="visibility">public</field>
+        <field name="enroll">public</field>
+        <field name="website_published">True</field>
+        <field name="website_id" ref="website.default_website"/>
+    </record>
+
+    <record id="course_employment" model="slide.channel">
+        <field name="name">Professional Employment &amp; Recruitment</field>
+        <field name="description">دورة متخصصة في مهارات التوظيف والاستقطاب. تعلم كيفية إعداد السيرة الذاتية وإجراء المقابلات والتفاوض على الراتب.</field>
+        <field name="channel_type">training</field>
+        <field name="visibility">public</field>
+        <field name="enroll">public</field>
+        <field name="website_published">True</field>
+        <field name="website_id" ref="website.default_website"/>
+    </record>
+
+</odoo>

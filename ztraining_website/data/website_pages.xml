@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- ─── About Us Page ─────────────────────────────────────────── -->
+    <record id="page_about_ztraining" model="website.page">
+        <field name="name">About Us</field>
+        <field name="url">/about</field>
+        <field name="view_id" ref="page_about_ztraining_view"/>
+        <field name="website_id" ref="website.default_website"/>
+        <field name="is_published">True</field>
+        <field name="website_indexed">True</field>
+    </record>
+
+    <!-- ─── Services Page ─────────────────────────────────────────── -->
+    <record id="page_services_ztraining" model="website.page">
+        <field name="name">Our Services</field>
+        <field name="url">/services</field>
+        <field name="view_id" ref="page_services_ztraining_view"/>
+        <field name="website_id" ref="website.default_website"/>
+        <field name="is_published">True</field>
+        <field name="website_indexed">True</field>
+    </record>
+
+    <!-- ─── Professional Communities Page ────────────────────────── -->
+    <record id="page_communities_ztraining" model="website.page">
+        <field name="name">Professional Communities</field>
+        <field name="url">/communities</field>
+        <field name="view_id" ref="page_communities_ztraining_view"/>
+        <field name="website_id" ref="website.default_website"/>
+        <field name="is_published">True</field>
+        <field name="website_indexed">True</field>
+    </record>
+</odoo>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- ─── Workshops & Events ────────────────────────────────────── -->
+
+    <record id="event_customer_service_workshop" model="event.event">
+        <field name="name">Customer Service Excellence Workshop</field>
+        <field name="description" type="html">
+            <p>ورشة عمل متخصصة في التميز في خدمة العملاء. تعلم أحدث تقنيات إدارة العملاء وبناء تجربة عملاء استثنائية.</p>
+        </field>
+        <field name="date_begin" eval="(datetime.now() + timedelta(days=14)).strftime('%Y-%m-%d 09:00:00')"/>
+        <field name="date_end" eval="(datetime.now() + timedelta(days=14)).strftime('%Y-%m-%d 17:00:00')"/>
+        <field name="website_published">True</field>
+        <field name="website_id" ref="website.default_website"/>
+    </record>
+
+    <record id="event_networking_fair" model="event.event">
+        <field name="name">Professional Networking &amp; Career Fair</field>
+        <field name="description" type="html">
+            <p>معرض التوظيف والتواصل المهني - فرصتك للقاء كبرى الشركات والحصول على فرص عمل مميزة في الإمارات والخليج.</p>
+        </field>
+        <field name="date_begin" eval="(datetime.now() + timedelta(days=21)).strftime('%Y-%m-%d 09:00:00')"/>
+        <field name="date_end" eval="(datetime.now() + timedelta(days=21)).strftime('%Y-%m-%d 15:00:00')"/>
+        <field name="website_published">True</field>
+        <field name="website_id" ref="website.default_website"/>
+    </record>
+
+    <record id="event_hr_summit" model="event.event">
+        <field name="name">HR &amp; Talent Management Summit</field>
+        <field name="description" type="html">
+            <p>قمة إدارة الموارد البشرية والمواهب. نقاشات مع خبراء الصناعة حول مستقبل العمل واستراتيجيات استقطاب الكفاءات.</p>
+        </field>
+        <field name="date_begin" eval="(datetime.now() + timedelta(days=30)).strftime('%Y-%m-%d 09:00:00')"/>
+        <field name="date_end" eval="(datetime.now() + timedelta(days=30)).strftime('%Y-%m-%d 17:00:00')"/>
+        <field name="website_published">True</field>
+        <field name="website_id" ref="website.default_website"/>
+    </record>
+
+    <record id="event_civil_engineering_day" model="event.event">
+        <field name="name">Civil Engineering Professional Development Day</field>
+        <field name="description" type="html">
+            <p>يوم التطوير المهني للمهندسين المدنيين. جلسات تقنية ومهنية متخصصة لمجتمع المهندسين المدنيين.</p>
+        </field>
+        <field name="date_begin" eval="(datetime.now() + timedelta(days=45)).strftime('%Y-%m-%d 09:00:00')"/>
+        <field name="date_end" eval="(datetime.now() + timedelta(days=45)).strftime('%Y-%m-%d 17:00:00')"/>
+        <field name="website_published">True</field>
+        <field name="website_id" ref="website.default_website"/>
+    </record>
+
+</odoo>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- ─── Activate Arabic Language ──────────────────────────────── -->
+    <!-- First arg = record IDs (empty list = new recordset), second = code -->
+    <function model="res.lang" name="_activate_lang" eval="([], 'ar_001')"/>
+
+    <!-- ─── Website Settings ──────────────────────────────────────── -->
+    <record id="website.default_website" model="website">
+        <field name="name">Z Training Club</field>
+        <field name="company_id" ref="base.main_company"/>
+        <field name="default_lang_id" ref="base.lang_ar"/>
+        <field name="theme_id" ref="base.module_theme_clean"/>
+        <field name="social_facebook">https://www.facebook.com/ztrainingclub</field>
+        <field name="social_instagram">https://www.instagram.com/ztrainingclub</field>
+        <field name="social_linkedin">https://www.linkedin.com/company/ztrainingclub</field>
+        <field name="social_twitter">https://twitter.com/ztrainingclub</field>
+        <field name="social_youtube">https://www.youtube.com/@ztrainingclub</field>
+    </record>
+
+    <!-- ─── Add Arabic to website languages ──────────────────────── -->
+    <record id="website.default_website" model="website">
+        <field name="language_ids" eval="[(4, ref('base.lang_ar')), (4, ref('base.lang_en'))]"/>
+    </record>
+</odoo>
